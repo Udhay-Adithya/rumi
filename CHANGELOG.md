@@ -20,3 +20,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Unstyled shimmer, pulse, and streaming cursor primitives that respect `RumiConfig` motion settings.
 - `PromptComposerState` for draft text, attachment staging, and submissions.
 - `RumiTheme` seeds core content color from the host Material 3 `LocalContentColor`.
+- Conversation components: `MessageList`, `MessageBubble`, `StreamingResponse`, `MessageActions`, `TypingIndicator`, `SuggestionChips`, and `EmptyThread`.
+- Reasoning and tool components: `ReasoningAccordion` and `ToolCallCard`.
+- Source and artifact components: `SourceList`, `InlineCitation`, and `ArtifactCard`.

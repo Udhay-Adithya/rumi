@@ -1,4 +1,70 @@
+public final class io/github/udhayadithya/rumi/material3/ArtifactCardKt {
+	public static final fun ArtifactCard (Lio/github/udhayadithya/rumi/core/Artifact;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ArtifactCardKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$ArtifactCardKt;
+	public fun <init> ()V
+	public final fun getLambda$487845427$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$MessageBubbleKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$MessageBubbleKt;
+	public fun <init> ()V
+	public final fun getLambda$235933126$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$MessageListKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$MessageListKt;
+	public fun <init> ()V
+	public final fun getLambda$1900020864$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class io/github/udhayadithya/rumi/material3/EmptyThreadKt {
+	public static final fun EmptyThread (Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/InlineCitationKt {
+	public static final fun InlineCitation (ILandroidx/compose/ui/Modifier;Lio/github/udhayadithya/rumi/core/Source;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/MessageActionsKt {
+	public static final fun MessageActions (Landroidx/compose/ui/Modifier;ZZZZZLkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;III)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/MessageBubbleKt {
+	public static final fun MessageBubble (Lio/github/udhayadithya/rumi/core/MessageRole;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/MessageListKt {
+	public static final fun MessageList (ILio/github/udhayadithya/rumi/core/MessageListState;Landroidx/compose/ui/Modifier;Ljava/lang/Object;ZLandroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/layout/Arrangement$Vertical;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ReasoningAccordionKt {
+	public static final fun ReasoningAccordion (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/RumiThemeKt {
 	public static final fun RumiTheme (Lio/github/udhayadithya/rumi/core/RumiConfig;Landroidx/compose/material3/ColorScheme;Landroidx/compose/material3/Shapes;Landroidx/compose/material3/Typography;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/SourceListKt {
+	public static final fun SourceList (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/StreamingResponseKt {
+	public static final fun StreamingResponse (ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/SuggestionChipsKt {
+	public static final fun SuggestionChips (Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Ljava/lang/String;ZLandroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ToolCallCardKt {
+	public static final fun ToolCallCard (Lio/github/udhayadithya/rumi/core/MessagePart$ToolCall;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/TypingIndicatorKt {
+	public static final fun TypingIndicator (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
 }
 
