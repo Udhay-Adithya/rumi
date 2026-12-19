@@ -35,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sample-specific Detekt overrides for declarative Compose UI style.
 - GitHub Actions CI workflow with JVM, Android, Wasm, and iOS verification, test report uploads, and GitHub Pages deployment for the Wasm sample.
 - Tag-driven release workflow for signed Maven Central publishing and GitHub releases.
+- README, getting started, architecture, component, theming and accessibility, sample, release, and contributing documentation.
 
 ### Fixed
 
