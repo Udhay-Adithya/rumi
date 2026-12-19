@@ -1,3 +1,7 @@
+public final class io/github/udhayadithya/rumi/material3/AgentGraphKt {
+	public static final fun AgentGraph-hGBTI10 (Lio/github/udhayadithya/rumi/core/WorkflowGraph;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;FFLandroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/ApprovalCardKt {
 	public static final fun ApprovalCard (Lio/github/udhayadithya/rumi/core/ApprovalRequest;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
@@ -10,8 +14,24 @@ public final class io/github/udhayadithya/rumi/material3/AttachmentChipKt {
 	public static final fun AttachmentChip (Lio/github/udhayadithya/rumi/core/PromptAttachment;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
 }
 
+public final class io/github/udhayadithya/rumi/material3/AudioWaveformKt {
+	public static final fun AudioWaveform-yrwZFoE (Ljava/util/List;Landroidx/compose/ui/Modifier;ZIJLandroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/BranchSwitcherKt {
+	public static final fun BranchSwitcher (IILandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/CheckpointDividerKt {
+	public static final fun CheckpointDivider (Lio/github/udhayadithya/rumi/core/Checkpoint;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/ClarificationCardKt {
 	public static final fun ClarificationCard (Lio/github/udhayadithya/rumi/core/ClarificationRequest;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/CodeBlockKt {
+	public static final fun CodeBlock (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;ZIZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ApprovalCardKt {
@@ -30,6 +50,13 @@ public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$At
 	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$AttachmentChipKt;
 	public fun <init> ()V
 	public final fun getLambda$1815501680$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$CheckpointDividerKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$CheckpointDividerKt;
+	public fun <init> ()V
+	public final fun getLambda$170070480$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$894735353$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
 }
 
 public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ClarificationCardKt {
@@ -74,8 +101,49 @@ public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$St
 	public final fun getLambda$553341033$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
 }
 
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$VoiceSessionBarKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$VoiceSessionBarKt;
+	public fun <init> ()V
+	public final fun getLambda$-1506346212$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$1726184086$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$266324130$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+}
+
 public final class io/github/udhayadithya/rumi/material3/ContextMeterKt {
 	public static final fun ContextMeter (Lio/github/udhayadithya/rumi/core/ContextUsage;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/DiffBlockKt {
+	public static final fun DiffBlock (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/DiffLine {
+	public static final field $stable I
+	public fun <init> (Lio/github/udhayadithya/rumi/material3/DiffLineKind;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Lio/github/udhayadithya/rumi/material3/DiffLineKind;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/Integer;
+	public final fun component4 ()Ljava/lang/Integer;
+	public final fun copy (Lio/github/udhayadithya/rumi/material3/DiffLineKind;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/material3/DiffLine;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/material3/DiffLine;Lio/github/udhayadithya/rumi/material3/DiffLineKind;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/material3/DiffLine;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/lang/String;
+	public final fun getKind ()Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public final fun getNewLineNumber ()Ljava/lang/Integer;
+	public final fun getOldLineNumber ()Ljava/lang/Integer;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/material3/DiffLineKind : java/lang/Enum {
+	public static final field Addition Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public static final field Context Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public static final field Deletion Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public static final field Hunk Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/material3/DiffLineKind;
+	public static fun values ()[Lio/github/udhayadithya/rumi/material3/DiffLineKind;
 }
 
 public final class io/github/udhayadithya/rumi/material3/EmptyThreadKt {
@@ -153,11 +221,23 @@ public final class io/github/udhayadithya/rumi/material3/TaskQueueKt {
 	public static final fun TaskQueue (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
+public final class io/github/udhayadithya/rumi/material3/TerminalBlockKt {
+	public static final fun TerminalBlock (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Integer;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/ToolCallCardKt {
 	public static final fun ToolCallCard (Lio/github/udhayadithya/rumi/core/MessagePart$ToolCall;Landroidx/compose/ui/Modifier;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class io/github/udhayadithya/rumi/material3/TypingIndicatorKt {
 	public static final fun TypingIndicator (Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/VoiceOrbKt {
+	public static final fun VoiceOrb-iHT-50w (Lio/github/udhayadithya/rumi/core/VoicePhase;Landroidx/compose/ui/Modifier;FFFLkotlin/jvm/functions/Function0;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/VoiceSessionBarKt {
+	public static final fun VoiceSessionBar (Lio/github/udhayadithya/rumi/core/VoiceSessionStatus;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
 }
 

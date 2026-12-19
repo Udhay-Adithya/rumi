@@ -26,3 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Human-in-the-loop and status components: `ApprovalCard`, `ClarificationCard`, `ErrorCard`, and `StreamStatusBanner`.
 - Planning and context components: `PlanCard`, `TaskQueue`, and `ContextMeter`.
 - Prompting components: `PromptComposer`, `ModelSelector`, and `AttachmentChip`.
+- Code and terminal components: `CodeBlock`, `TerminalBlock`, and `DiffBlock`.
+- Branching components: `CheckpointDivider` and `BranchSwitcher`.
+- Workflow graph component: `AgentGraph` with layered layout, zoom controls, and accessible node actions.
+- Voice components: `VoiceSessionBar`, `VoiceOrb`, and `AudioWaveform`.
