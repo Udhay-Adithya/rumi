@@ -74,7 +74,12 @@ compose.desktop {
 
         nativeDistributions {
             packageName = "RumiSample"
-            packageVersion = "0.1.0"
+            packageVersion =
+                providers
+                    .gradleProperty("VERSION_NAME")
+                    .get()
+                    .substringBefore('-')
+                    .substringBefore('+')
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
         }
     }
