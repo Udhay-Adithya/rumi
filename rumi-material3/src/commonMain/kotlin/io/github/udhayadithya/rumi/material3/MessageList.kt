@@ -12,12 +12,15 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.MutableIntState
 import androidx.compose.runtime.MutableState
 import androidx.compose.runtime.State
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
@@ -30,11 +33,13 @@ import androidx.compose.ui.unit.dp
 import io.github.udhayadithya.rumi.core.LocalRumiConfig
 import io.github.udhayadithya.rumi.core.MessageListState
 import io.github.udhayadithya.rumi.core.rememberMessageListState
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 private const val CONVERSATION_DESCRIPTION = "Conversation"
 private const val NEW_MESSAGES_LABEL = "New messages"
 private const val JUMP_TO_LATEST_LABEL = "Jump to latest"
+private const val MAX_FOLLOW_MEASURE_PASSES = 3
 private val jumpButtonBottomPadding = 12.dp
 
 /**
@@ -71,12 +76,15 @@ public fun MessageList(
 ) {
     val versionTracker = remember { VersionTracker(contentVersion) }
     val autoScroll = remember { mutableStateOf(false) }
+    val scrollGeneration = remember { mutableIntStateOf(0) }
     val haptics = LocalHapticFeedback.current
     val hapticsEnabled = LocalRumiConfig.current.hapticsEnabled
     val animationsEnabled = LocalRumiConfig.current.animationsEnabled
     val scope = rememberCoroutineScope()
     ObserveUserScroll(state = state, autoScroll = autoScroll)
     LaunchedEffect(state, itemCount, contentVersion) {
+        val generation = scrollGeneration.intValue + 1
+        scrollGeneration.intValue = generation
         state.onItemCountChanged(itemCount)
         if (versionTracker.value != contentVersion) {
             versionTracker.value = contentVersion
@@ -87,8 +95,15 @@ public fun MessageList(
             try {
                 followNewest(state = state, itemCount = itemCount)
             } finally {
-                autoScroll.value = false
+                releaseAutoScroll(
+                    autoScroll = autoScroll,
+                    scrollGeneration = scrollGeneration,
+                    generation = generation,
+                    listState = state.listState,
+                )
             }
+        } else {
+            autoScroll.value = false
         }
     }
     Box(modifier = modifier) {
@@ -119,6 +134,7 @@ public fun MessageList(
                             itemCount = itemCount,
                             animated = animationsEnabled && !isStreaming,
                             autoScroll = autoScroll,
+                            scrollGeneration = scrollGeneration,
                         )
                     }
                 },
@@ -177,15 +193,28 @@ private suspend fun followNewest(
     val lastIndex = itemCount - 1
     if (lastIndex >= 0) {
         listState.scrollToItem(lastIndex)
-        val layout = listState.layoutInfo
-        val lastItem = layout.visibleItemsInfo.lastOrNull { it.index == lastIndex }
-        if (lastItem != null) {
+        repeat(MAX_FOLLOW_MEASURE_PASSES) {
+            withFrameNanos { }
+            val layout = listState.layoutInfo
+            val lastItem = layout.visibleItemsInfo.lastOrNull { it.index == lastIndex } ?: return
             val viewportEnd = layout.viewportEndOffset - layout.afterContentPadding
             val overflow = lastItem.offset + lastItem.size - viewportEnd
-            if (overflow > 0) {
-                listState.scrollBy(overflow.toFloat())
-            }
+            if (overflow <= 0) return
+            listState.scrollBy(overflow.toFloat())
         }
+    }
+}
+
+private suspend fun releaseAutoScroll(
+    autoScroll: MutableState<Boolean>,
+    scrollGeneration: MutableIntState,
+    generation: Int,
+    listState: androidx.compose.foundation.lazy.LazyListState,
+) {
+    if (scrollGeneration.intValue != generation) return
+    snapshotFlow { listState.isScrollInProgress }.first { !it }
+    if (scrollGeneration.intValue == generation) {
+        autoScroll.value = false
     }
 }
 
@@ -194,7 +223,10 @@ private suspend fun jumpToLatest(
     itemCount: Int,
     animated: Boolean,
     autoScroll: MutableState<Boolean>,
+    scrollGeneration: MutableIntState,
 ) {
+    val generation = scrollGeneration.intValue + 1
+    scrollGeneration.intValue = generation
     autoScroll.value = true
     try {
         if (animated) {
@@ -204,7 +236,12 @@ private suspend fun jumpToLatest(
             state.markPinnedToBottom()
         }
     } finally {
-        autoScroll.value = false
+        releaseAutoScroll(
+            autoScroll = autoScroll,
+            scrollGeneration = scrollGeneration,
+            generation = generation,
+            listState = state.listState,
+        )
     }
 }
 

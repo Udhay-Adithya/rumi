@@ -37,3 +37,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Type `MessagePart.Source.source` and `MessagePart.Artifact.artifact` as the normalized core models instead of the part classes.
 - Return an immutable attachment snapshot from `PromptComposerState` so equality behaves consistently on every platform.
+- Keep `MessageList` anchored to the newest content when a streaming item grows beyond the viewport or gains trailing slots.

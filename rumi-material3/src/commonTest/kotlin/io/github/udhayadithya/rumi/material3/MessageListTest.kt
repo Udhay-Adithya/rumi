@@ -98,6 +98,49 @@ class MessageListTest {
         }
 
     @Test
+    fun staysPinnedWhenStreamingContentGrowsBeyondTheViewport() =
+        runComposeUiTest {
+            val state = MessageListState()
+            val version = mutableStateOf(0)
+            setContent {
+                RumiTheme(config = testConfig()) {
+                    MessageList(
+                        itemCount = 1,
+                        state = state,
+                        modifier = Modifier.fillMaxSize(),
+                        contentVersion = version.value,
+                        isStreaming = true,
+                    ) {
+                        item {
+                            Box(
+                                modifier =
+                                    Modifier
+                                        .fillMaxWidth()
+                                        .height(if (version.value == 0) 120.dp else 2_400.dp),
+                            ) {
+                                Text(text = "Start of response")
+                                Text(
+                                    text = "End of long response",
+                                    modifier = Modifier.align(androidx.compose.ui.Alignment.BottomStart),
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
+            waitForIdle()
+            onNodeWithText("End of long response").assertIsDisplayed()
+            runOnIdle { version.value = 1 }
+            waitForIdle()
+            onNodeWithText("End of long response").assertIsDisplayed()
+            runOnIdle { version.value = 2 }
+            waitForIdle()
+            onNodeWithText("End of long response").assertIsDisplayed()
+            runOnIdle { assertTrue(state.isPinnedToBottom) }
+        }
+
+    @Test
     fun jumpButtonAppearsAfterScrollingUpAndReturnsToLatest() =
         runComposeUiTest {
             val state = MessageListState()
