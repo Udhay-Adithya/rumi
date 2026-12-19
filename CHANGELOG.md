@@ -47,3 +47,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Return an immutable attachment snapshot from `PromptComposerState` so equality behaves consistently on every platform.
 - Keep `MessageList` anchored to the newest content when a streaming item grows beyond the viewport or gains trailing slots.
 - Preserve spacing between streamed tokens in the sample Workbench simulation.
+- Use a no-sandbox ChromeHeadless launcher for Wasm browser tests when `CI` is set, so Linux runners without user namespaces can launch the test browser.

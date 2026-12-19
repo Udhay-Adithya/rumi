@@ -11,6 +11,8 @@ plugins {
     alias(libs.plugins.maven.publish)
 }
 
+val ciBrowserWithoutSandbox = providers.environmentVariable("CI").isPresent
+
 kotlin {
     android {
         namespace = "io.github.udhayadithya.rumi.material3"
@@ -36,7 +38,17 @@ kotlin {
     iosSimulatorArm64()
 
     wasmJs {
-        browser()
+        browser {
+            testTask {
+                useKarma {
+                    if (ciBrowserWithoutSandbox) {
+                        useChromeHeadlessNoSandbox()
+                    } else {
+                        useChromeHeadless()
+                    }
+                }
+            }
+        }
         binaries.executable()
     }
 

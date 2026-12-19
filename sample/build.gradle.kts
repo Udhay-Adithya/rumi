@@ -10,6 +10,8 @@ plugins {
     alias(libs.plugins.detekt)
 }
 
+val ciBrowserWithoutSandbox = providers.environmentVariable("CI").isPresent
+
 kotlin {
     android {
         namespace = "io.github.udhayadithya.rumi.sample"
@@ -32,7 +34,17 @@ kotlin {
     }
 
     wasmJs {
-        browser()
+        browser {
+            testTask {
+                useKarma {
+                    if (ciBrowserWithoutSandbox) {
+                        useChromeHeadlessNoSandbox()
+                    } else {
+                        useChromeHeadless()
+                    }
+                }
+            }
+        }
         binaries.executable()
     }
 
