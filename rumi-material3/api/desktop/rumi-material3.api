@@ -1,11 +1,50 @@
+public final class io/github/udhayadithya/rumi/material3/ApprovalCardKt {
+	public static final fun ApprovalCard (Lio/github/udhayadithya/rumi/core/ApprovalRequest;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/ArtifactCardKt {
 	public static final fun ArtifactCard (Lio/github/udhayadithya/rumi/core/Artifact;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/AttachmentChipKt {
+	public static final fun AttachmentChip (Lio/github/udhayadithya/rumi/core/PromptAttachment;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ClarificationCardKt {
+	public static final fun ClarificationCard (Lio/github/udhayadithya/rumi/core/ClarificationRequest;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ApprovalCardKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$ApprovalCardKt;
+	public fun <init> ()V
+	public final fun getLambda$-976527153$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
 }
 
 public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ArtifactCardKt {
 	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$ArtifactCardKt;
 	public fun <init> ()V
 	public final fun getLambda$487845427$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$AttachmentChipKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$AttachmentChipKt;
+	public fun <init> ()V
+	public final fun getLambda$1815501680$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ClarificationCardKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$ClarificationCardKt;
+	public fun <init> ()V
+	public final fun getLambda$-1551658533$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$-483391435$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$-676322636$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+	public final fun getLambda$1252413316$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$ErrorCardKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$ErrorCardKt;
+	public fun <init> ()V
+	public final fun getLambda$-1652956629$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
 }
 
 public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$MessageBubbleKt {
@@ -20,8 +59,31 @@ public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$Me
 	public final fun getLambda$1900020864$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function2;
 }
 
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$PromptComposerKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$PromptComposerKt;
+	public fun <init> ()V
+	public final fun getLambda$-1149600663$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$-554563556$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$1964427573$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+	public final fun getLambda$2018831081$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ComposableSingletons$StreamStatusBannerKt {
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/material3/ComposableSingletons$StreamStatusBannerKt;
+	public fun <init> ()V
+	public final fun getLambda$553341033$io_github_udhay_adithya_rumi_material3 ()Lkotlin/jvm/functions/Function3;
+}
+
+public final class io/github/udhayadithya/rumi/material3/ContextMeterKt {
+	public static final fun ContextMeter (Lio/github/udhayadithya/rumi/core/ContextUsage;Landroidx/compose/ui/Modifier;Ljava/lang/String;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/EmptyThreadKt {
 	public static final fun EmptyThread (Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/ErrorCardKt {
+	public static final fun ErrorCard (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class io/github/udhayadithya/rumi/material3/InlineCitationKt {
@@ -40,6 +102,18 @@ public final class io/github/udhayadithya/rumi/material3/MessageListKt {
 	public static final fun MessageList (ILio/github/udhayadithya/rumi/core/MessageListState;Landroidx/compose/ui/Modifier;Ljava/lang/Object;ZLandroidx/compose/foundation/layout/PaddingValues;Landroidx/compose/foundation/layout/Arrangement$Vertical;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
+public final class io/github/udhayadithya/rumi/material3/ModelSelectorKt {
+	public static final fun ModelSelector (Ljava/util/List;Ljava/lang/String;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Ljava/lang/String;ZLandroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/PlanCardKt {
+	public static final fun PlanCard (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/PromptComposerKt {
+	public static final fun PromptComposer (Lio/github/udhayadithya/rumi/core/PromptComposerState;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZZILkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;III)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/ReasoningAccordionKt {
 	public static final fun ReasoningAccordion (Ljava/lang/String;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ZLkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
@@ -52,12 +126,31 @@ public final class io/github/udhayadithya/rumi/material3/SourceListKt {
 	public static final fun SourceList (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;ZLkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
+public final class io/github/udhayadithya/rumi/material3/StreamConnectionState : java/lang/Enum {
+	public static final field Connected Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static final field Offline Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static final field Paused Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static final field RateLimited Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static final field Reconnecting Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+	public static fun values ()[Lio/github/udhayadithya/rumi/material3/StreamConnectionState;
+}
+
+public final class io/github/udhayadithya/rumi/material3/StreamStatusBannerKt {
+	public static final fun StreamStatusBanner (Lio/github/udhayadithya/rumi/material3/StreamConnectionState;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/jvm/functions/Function0;Landroidx/compose/runtime/Composer;II)V
+}
+
 public final class io/github/udhayadithya/rumi/material3/StreamingResponseKt {
 	public static final fun StreamingResponse (ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class io/github/udhayadithya/rumi/material3/SuggestionChipsKt {
 	public static final fun SuggestionChips (Ljava/util/List;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function1;Ljava/lang/String;ZLandroidx/compose/runtime/Composer;II)V
+}
+
+public final class io/github/udhayadithya/rumi/material3/TaskQueueKt {
+	public static final fun TaskQueue (Ljava/util/List;Landroidx/compose/ui/Modifier;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/runtime/Composer;II)V
 }
 
 public final class io/github/udhayadithya/rumi/material3/ToolCallCardKt {

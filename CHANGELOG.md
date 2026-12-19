@@ -23,3 +23,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Conversation components: `MessageList`, `MessageBubble`, `StreamingResponse`, `MessageActions`, `TypingIndicator`, `SuggestionChips`, and `EmptyThread`.
 - Reasoning and tool components: `ReasoningAccordion` and `ToolCallCard`.
 - Source and artifact components: `SourceList`, `InlineCitation`, and `ArtifactCard`.
+- Human-in-the-loop and status components: `ApprovalCard`, `ClarificationCard`, `ErrorCard`, and `StreamStatusBanner`.
+- Planning and context components: `PlanCard`, `TaskQueue`, and `ContextMeter`.
+- Prompting components: `PromptComposer`, `ModelSelector`, and `AttachmentChip`.
