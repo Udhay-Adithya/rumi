@@ -14,3 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Ktlint, Detekt, ABI validation, and Maven Central publication configuration.
 - `RumiConfig` and `RumiTheme` runtime configuration entry points with unit and Compose UI tests.
 - Multiplatform sample shell for Android, desktop, and web.
+- Provider-agnostic conversation, reasoning, tool call, source, plan, approval, clarification, artifact, checkpoint, prompt, model, graph, and voice models.
+- Think-tag stream parser and accumulator with chunk-boundary-safe reasoning extraction.
+- Typewriter, message-list follow, and graph layout utilities with deterministic tests.
+- Unstyled shimmer, pulse, and streaming cursor primitives that respect `RumiConfig` motion settings.

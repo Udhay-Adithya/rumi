@@ -1,3 +1,672 @@
+public final class io/github/udhayadithya/rumi/core/ActivityStatus : java/lang/Enum {
+	public static final field Cancelled Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field Completed Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field Failed Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field InProgress Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field Pending Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field Skipped Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static final field WaitingForInput Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ActivityStatus;
+}
+
+public final class io/github/udhayadithya/rumi/core/ApprovalDecision : java/lang/Enum {
+	public static final field Approve Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public static final field ApproveAlways Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public static final field Deny Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+}
+
+public final class io/github/udhayadithya/rumi/core/ApprovalRequest {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalRisk;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalDecision;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalRisk;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalDecision;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component10 ()Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Z
+	public final fun component9 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalRisk;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalDecision;)Lio/github/udhayadithya/rumi/core/ApprovalRequest;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ApprovalRequest;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalRisk;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;Lio/github/udhayadithya/rumi/core/ApprovalDecision;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ApprovalRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAllowAlways ()Z
+	public final fun getApproveLabel ()Ljava/lang/String;
+	public final fun getDecision ()Lio/github/udhayadithya/rumi/core/ApprovalDecision;
+	public final fun getDetails ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getRejectLabel ()Ljava/lang/String;
+	public final fun getRisk ()Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getToolName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isResolved ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ApprovalRisk : java/lang/Enum {
+	public static final field High Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public static final field Low Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public static final field Medium Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ApprovalRisk;
+}
+
+public final class io/github/udhayadithya/rumi/core/Artifact {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ArtifactKind;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ArtifactKind;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ArtifactKind;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/Artifact;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/Artifact;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ArtifactKind;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/Artifact;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/lang/String;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getKind ()Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public final fun getLanguage ()Ljava/lang/String;
+	public final fun getMediaType ()Ljava/lang/String;
+	public final fun getSubtitle ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ArtifactKind : java/lang/Enum {
+	public static final field Code Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static final field Data Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static final field Document Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static final field Image Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static final field Other Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ArtifactKind;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ArtifactKind;
+}
+
+public final class io/github/udhayadithya/rumi/core/AttachmentKind : java/lang/Enum {
+	public static final field Audio Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static final field Data Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static final field Document Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static final field File Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static final field Image Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static final field Other Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/AttachmentKind;
+}
+
+public final class io/github/udhayadithya/rumi/core/ChatMessage {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;Ljava/util/List;Lio/github/udhayadithya/rumi/core/MessageStatus;Ljava/lang/Long;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;Ljava/util/List;Lio/github/udhayadithya/rumi/core/MessageStatus;Ljava/lang/Long;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lio/github/udhayadithya/rumi/core/MessageRole;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public final fun component5 ()Ljava/lang/Long;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;Ljava/util/List;Lio/github/udhayadithya/rumi/core/MessageStatus;Ljava/lang/Long;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ChatMessage;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ChatMessage;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;Ljava/util/List;Lio/github/udhayadithya/rumi/core/MessageStatus;Ljava/lang/Long;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ChatMessage;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAuthorName ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getParts ()Ljava/util/List;
+	public final fun getRole ()Lio/github/udhayadithya/rumi/core/MessageRole;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public final fun getTextContent ()Ljava/lang/String;
+	public final fun getTimestampMillis ()Ljava/lang/Long;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ChatModelKt {
+	public static final fun resolvedDomain (Lio/github/udhayadithya/rumi/core/Source;)Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ChatStreamAccumulator {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;)V
+	public synthetic fun <init> (Ljava/lang/String;Lio/github/udhayadithya/rumi/core/MessageRole;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun accept (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ChatMessage;
+	public final fun complete ()Lio/github/udhayadithya/rumi/core/ChatMessage;
+	public final fun reset ()V
+	public final fun snapshot ()Lio/github/udhayadithya/rumi/core/ChatMessage;
+	public final fun stop ()Lio/github/udhayadithya/rumi/core/ChatMessage;
+}
+
+public final class io/github/udhayadithya/rumi/core/Checkpoint {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Lio/github/udhayadithya/rumi/core/Checkpoint;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/Checkpoint;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/Checkpoint;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getMessageId ()Ljava/lang/String;
+	public final fun getMessageIndex ()I
+	public final fun getTimestampLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/Citation {
+	public static final field $stable I
+	public fun <init> (ILjava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (ILjava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()I
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (ILjava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/Citation;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/Citation;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/Citation;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIndex ()I
+	public final fun getSourceId ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ClarificationAnswer {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/Set;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/util/Set;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/Set;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/util/Set;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ClarificationAnswer;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ClarificationAnswer;Ljava/util/Set;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ClarificationAnswer;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSelectedOptionIds ()Ljava/util/Set;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ClarificationOption {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ClarificationOption;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ClarificationOption;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ClarificationOption;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ClarificationRequest {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZZLio/github/udhayadithya/rumi/core/ClarificationAnswer;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZZLio/github/udhayadithya/rumi/core/ClarificationAnswer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/util/List;
+	public final fun component5 ()Z
+	public final fun component6 ()Z
+	public final fun component7 ()Lio/github/udhayadithya/rumi/core/ClarificationAnswer;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZZLio/github/udhayadithya/rumi/core/ClarificationAnswer;)Lio/github/udhayadithya/rumi/core/ClarificationRequest;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ClarificationRequest;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ZZLio/github/udhayadithya/rumi/core/ClarificationAnswer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ClarificationRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAllowFreeText ()Z
+	public final fun getAllowMultiple ()Z
+	public final fun getAnswer ()Lio/github/udhayadithya/rumi/core/ClarificationAnswer;
+	public final fun getContext ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getOptions ()Ljava/util/List;
+	public final fun getQuestion ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ContextLevel : java/lang/Enum {
+	public static final field Critical Lio/github/udhayadithya/rumi/core/ContextLevel;
+	public static final field Normal Lio/github/udhayadithya/rumi/core/ContextLevel;
+	public static final field Warning Lio/github/udhayadithya/rumi/core/ContextLevel;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ContextLevel;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ContextLevel;
+}
+
+public final class io/github/udhayadithya/rumi/core/ContextUsage {
+	public static final field $stable I
+	public static final field CRITICAL_THRESHOLD F
+	public static final field Companion Lio/github/udhayadithya/rumi/core/ContextUsage$Companion;
+	public static final field WARNING_THRESHOLD F
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lio/github/udhayadithya/rumi/core/ContextUsage;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ContextUsage;IIILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ContextUsage;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCapacityTokens ()I
+	public final fun getLevel ()Lio/github/udhayadithya/rumi/core/ContextLevel;
+	public final fun getPercent ()I
+	public final fun getRatio ()F
+	public final fun getRemainingTokens ()I
+	public final fun getUsedTokens ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ContextUsage$Companion {
+}
+
+public final class io/github/udhayadithya/rumi/core/ConversationBranch {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ConversationBranch;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ConversationBranch;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ConversationBranch;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCheckpointId ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphEdge {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Z
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Lio/github/udhayadithya/rumi/core/GraphEdge;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/GraphEdge;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/GraphEdge;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFromId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getToId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isActive ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphLayout {
+	public static final field $stable I
+	public fun <init> (Ljava/util/Map;II)V
+	public final fun component1 ()Ljava/util/Map;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (Ljava/util/Map;II)Lio/github/udhayadithya/rumi/core/GraphLayout;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/GraphLayout;Ljava/util/Map;IIILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/GraphLayout;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColumnCount ()I
+	public final fun getPositions ()Ljava/util/Map;
+	public final fun getRowCount ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphModelsKt {
+	public static final fun layout (Lio/github/udhayadithya/rumi/core/WorkflowGraph;)Lio/github/udhayadithya/rumi/core/GraphLayout;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphNode {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/GraphNodeStatus;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/GraphNodeStatus;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public final fun component5 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/GraphNodeStatus;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/core/GraphNode;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/GraphNode;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/GraphNodeStatus;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/GraphNode;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColumn ()Ljava/lang/Integer;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public final fun getSubtitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphNodeStatus : java/lang/Enum {
+	public static final field Completed Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static final field Failed Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static final field Idle Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static final field Running Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static final field Waiting Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/GraphNodeStatus;
+}
+
+public final class io/github/udhayadithya/rumi/core/GraphPosition {
+	public static final field $stable I
+	public fun <init> (II)V
+	public final fun component1 ()I
+	public final fun component2 ()I
+	public final fun copy (II)Lio/github/udhayadithya/rumi/core/GraphPosition;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/GraphPosition;IIILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/GraphPosition;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getColumn ()I
+	public final fun getRow ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessageListState {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (II)V
+	public synthetic fun <init> (IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getHasUnreadContent ()Z
+	public final fun getItemCount ()I
+	public final fun getListState ()Landroidx/compose/foundation/lazy/LazyListState;
+	public final fun isPinnedToBottom ()Z
+	public final fun markPinnedToBottom ()V
+	public final fun onContentGrew ()V
+	public final fun onItemCountChanged (I)V
+	public final fun onUserScrolled (Z)V
+	public final fun requestScrollToBottom (Lkotlinx/coroutines/CoroutineScope;Z)V
+	public static synthetic fun requestScrollToBottom$default (Lio/github/udhayadithya/rumi/core/MessageListState;Lkotlinx/coroutines/CoroutineScope;ZILjava/lang/Object;)V
+	public final fun scrollToBottom (ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public static synthetic fun scrollToBottom$default (Lio/github/udhayadithya/rumi/core/MessageListState;ZLkotlin/coroutines/Continuation;ILjava/lang/Object;)Ljava/lang/Object;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessageListStateKt {
+	public static final fun rememberMessageListState (IILandroidx/compose/runtime/Composer;II)Lio/github/udhayadithya/rumi/core/MessageListState;
+}
+
+public abstract interface class io/github/udhayadithya/rumi/core/MessagePart {
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Approval : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Lio/github/udhayadithya/rumi/core/ApprovalRequest;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/ApprovalRequest;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/ApprovalRequest;)Lio/github/udhayadithya/rumi/core/MessagePart$Approval;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Approval;Lio/github/udhayadithya/rumi/core/ApprovalRequest;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Approval;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRequest ()Lio/github/udhayadithya/rumi/core/ApprovalRequest;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Artifact : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getArtifact ()Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Clarification : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Lio/github/udhayadithya/rumi/core/ClarificationRequest;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/ClarificationRequest;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/ClarificationRequest;)Lio/github/udhayadithya/rumi/core/MessagePart$Clarification;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Clarification;Lio/github/udhayadithya/rumi/core/ClarificationRequest;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Clarification;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRequest ()Lio/github/udhayadithya/rumi/core/ClarificationRequest;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Plan : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lio/github/udhayadithya/rumi/core/MessagePart$Plan;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Plan;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Plan;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getSteps ()Ljava/util/List;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Reasoning : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun component4 ()Ljava/lang/Long;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;)Lio/github/udhayadithya/rumi/core/MessagePart$Reasoning;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Reasoning;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Reasoning;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationMillis ()Ljava/lang/Long;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Source : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public final fun component2 ()Ljava/lang/Integer;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCitationIndex ()Ljava/lang/Integer;
+	public final fun getSource ()Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$Text : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/MessagePart$Text;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Text;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Text;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessagePart$ToolCall : io/github/udhayadithya/rumi/core/MessagePart {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun component7 ()Ljava/lang/Long;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;)Lio/github/udhayadithya/rumi/core/MessagePart$ToolCall;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$ToolCall;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Long;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$ToolCall;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDurationMillis ()Ljava/lang/Long;
+	public final fun getError ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getInput ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getOutput ()Ljava/lang/String;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessageRole : java/lang/Enum {
+	public static final field Assistant Lio/github/udhayadithya/rumi/core/MessageRole;
+	public static final field System Lio/github/udhayadithya/rumi/core/MessageRole;
+	public static final field Tool Lio/github/udhayadithya/rumi/core/MessageRole;
+	public static final field User Lio/github/udhayadithya/rumi/core/MessageRole;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/MessageRole;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/MessageRole;
+}
+
+public final class io/github/udhayadithya/rumi/core/MessageStatus : java/lang/Enum {
+	public static final field Complete Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public static final field Error Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public static final field Stopped Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public static final field Streaming Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/MessageStatus;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/MessageStatus;
+}
+
+public final class io/github/udhayadithya/rumi/core/ModelCapability : java/lang/Enum {
+	public static final field Audio Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static final field Reasoning Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static final field Streaming Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static final field Tools Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static final field Vision Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ModelCapability;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/ModelCapability;
+}
+
+public final class io/github/udhayadithya/rumi/core/ModelOption {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/util/Set;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/util/Set;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/Integer;
+	public final fun component6 ()Ljava/util/Set;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/util/Set;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ModelOption;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ModelOption;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/util/Set;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ModelOption;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBadge ()Ljava/lang/String;
+	public final fun getCapabilities ()Ljava/util/Set;
+	public final fun getContextWindowTokens ()Ljava/lang/Integer;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getProvider ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/PlanStep {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;)Lio/github/udhayadithya/rumi/core/PlanStep;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/PlanStep;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/PlanStep;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/PrimitivesKt {
+	public static final fun StreamingCursor-oMI9zvI (Landroidx/compose/ui/Modifier;JFFLandroidx/compose/runtime/Composer;II)V
+	public static final fun rememberPulseAlpha (FFILandroidx/compose/runtime/Composer;II)F
+	public static final fun rememberShimmerBrush-3J-VO9M (JILandroidx/compose/runtime/Composer;II)Landroidx/compose/ui/graphics/Brush;
+}
+
+public final class io/github/udhayadithya/rumi/core/PromptAttachment {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/AttachmentKind;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/AttachmentKind;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/AttachmentKind;)Lio/github/udhayadithya/rumi/core/PromptAttachment;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/PromptAttachment;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/AttachmentKind;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/PromptAttachment;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getKind ()Lio/github/udhayadithya/rumi/core/AttachmentKind;
+	public final fun getMediaType ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getSizeLabel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/PromptSubmission {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/util/List;)Lio/github/udhayadithya/rumi/core/PromptSubmission;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/PromptSubmission;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/PromptSubmission;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAttachments ()Ljava/util/List;
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/PromptSuggestion {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/PromptSuggestion;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/PromptSuggestion;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/PromptSuggestion;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getLabel ()Ljava/lang/String;
+	public final fun getPrompt ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
 public final class io/github/udhayadithya/rumi/core/RumiConfig {
 	public static final field $stable I
 	public fun <init> ()V
@@ -16,5 +685,189 @@ public final class io/github/udhayadithya/rumi/core/RumiConfig {
 
 public final class io/github/udhayadithya/rumi/core/RumiConfigKt {
 	public static final fun getLocalRumiConfig ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+	public static final fun getLocalRumiContentColor ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class io/github/udhayadithya/rumi/core/Source {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/core/Source;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/Source;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/Source;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDomain ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getIndex ()Ljava/lang/Integer;
+	public final fun getSnippet ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getUrl ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/TaskItem {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Float;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Float;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun component5 ()Ljava/lang/Float;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Float;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/TaskItem;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/TaskItem;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lio/github/udhayadithya/rumi/core/ActivityStatus;Ljava/lang/Float;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/TaskItem;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getMeta ()Ljava/lang/String;
+	public final fun getProgress ()Ljava/lang/Float;
+	public final fun getStatus ()Lio/github/udhayadithya/rumi/core/ActivityStatus;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class io/github/udhayadithya/rumi/core/ThinkStreamEvent {
+}
+
+public final class io/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningDelta : io/github/udhayadithya/rumi/core/ThinkStreamEvent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningDelta;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningDelta;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningDelta;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningEnd : io/github/udhayadithya/rumi/core/ThinkStreamEvent {
+	public static final field $stable I
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningEnd;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningStart : io/github/udhayadithya/rumi/core/ThinkStreamEvent {
+	public static final field $stable I
+	public static final field INSTANCE Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$ReasoningStart;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ThinkStreamEvent$TextDelta : io/github/udhayadithya/rumi/core/ThinkStreamEvent {
+	public static final field $stable I
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$TextDelta;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$TextDelta;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/ThinkStreamEvent$TextDelta;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getText ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/ThinkTagStreamParser {
+	public static final field $stable I
+	public static final field CLOSE_TAG Ljava/lang/String;
+	public static final field OPEN_TAG Ljava/lang/String;
+	public fun <init> ()V
+	public final fun feed (Ljava/lang/String;)Ljava/util/List;
+	public final fun finish ()Ljava/util/List;
+	public final fun reset ()V
+}
+
+public final class io/github/udhayadithya/rumi/core/TypewriterState {
+	public static final field $stable I
+	public static final field MILLIS_PER_SECOND F
+	public fun <init> ()V
+	public fun <init> (F)V
+	public synthetic fun <init> (FILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun advance (J)Z
+	public final fun append (Ljava/lang/String;)V
+	public final fun getCharsPerSecond ()F
+	public final fun getTargetText ()Ljava/lang/String;
+	public final fun getVisibleCharacterCount ()I
+	public final fun getVisibleText ()Ljava/lang/String;
+	public final fun isRevealing ()Z
+	public final fun reset ()V
+	public final fun revealAll ()V
+}
+
+public final class io/github/udhayadithya/rumi/core/TypewriterStateKt {
+	public static final fun rememberTypewriterState (FLandroidx/compose/runtime/Composer;II)Lio/github/udhayadithya/rumi/core/TypewriterState;
+}
+
+public final class io/github/udhayadithya/rumi/core/VoiceModelsKt {
+	public static final fun clampAudioLevel (F)F
+}
+
+public final class io/github/udhayadithya/rumi/core/VoicePhase : java/lang/Enum {
+	public static final field Connecting Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Ended Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Error Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Idle Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Listening Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Muted Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Speaking Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static final field Thinking Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public static fun values ()[Lio/github/udhayadithya/rumi/core/VoicePhase;
+}
+
+public final class io/github/udhayadithya/rumi/core/VoiceSessionStatus {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Lio/github/udhayadithya/rumi/core/VoicePhase;IFFLjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Lio/github/udhayadithya/rumi/core/VoicePhase;IFFLjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public final fun component2 ()I
+	public final fun component3 ()F
+	public final fun component4 ()F
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/VoicePhase;IFFLjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lio/github/udhayadithya/rumi/core/VoiceSessionStatus;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/VoiceSessionStatus;Lio/github/udhayadithya/rumi/core/VoicePhase;IFFLjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/VoiceSessionStatus;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getElapsedLabel ()Ljava/lang/String;
+	public final fun getElapsedSeconds ()I
+	public final fun getErrorMessage ()Ljava/lang/String;
+	public final fun getInputLevel ()F
+	public final fun getOutputLevel ()F
+	public final fun getPhase ()Lio/github/udhayadithya/rumi/core/VoicePhase;
+	public final fun getPhaseLabel ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getTranscript ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isActive ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class io/github/udhayadithya/rumi/core/WorkflowGraph {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (Ljava/util/List;Ljava/util/List;)V
+	public synthetic fun <init> (Ljava/util/List;Ljava/util/List;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Ljava/util/List;
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (Ljava/util/List;Ljava/util/List;)Lio/github/udhayadithya/rumi/core/WorkflowGraph;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/WorkflowGraph;Ljava/util/List;Ljava/util/List;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/WorkflowGraph;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getEdges ()Ljava/util/List;
+	public final fun getNodes ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
 }
 
