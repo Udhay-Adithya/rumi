@@ -1,0 +1,13 @@
+# Sample screens compose many design values in one function. Keep correctness and naming rules active while allowing
+# the declarative UI style that Compose apps normally use.
+complexity:
+  LongMethod:
+    active: false
+  TooManyFunctions:
+    active: false
+  CyclomaticComplexMethod:
+    active: false
+
+style:
+  MagicNumber:
+    active: false

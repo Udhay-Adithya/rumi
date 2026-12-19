@@ -87,7 +87,10 @@ ktlint {
 }
 
 detekt {
-    config.setFrom(rootProject.layout.projectDirectory.file("config/detekt/detekt.yml"))
+    config.setFrom(
+        rootProject.layout.projectDirectory.file("config/detekt/detekt.yml"),
+        rootProject.layout.projectDirectory.file("config/detekt/detekt-sample.yml"),
+    )
     source.setFrom(files("src"))
     buildUponDefaultConfig = true
     parallel = true

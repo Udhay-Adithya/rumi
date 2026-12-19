@@ -30,6 +30,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Branching components: `CheckpointDivider` and `BranchSwitcher`.
 - Workflow graph component: `AgentGraph` with layered layout, zoom controls, and accessible node actions.
 - Voice components: `VoiceSessionBar`, `VoiceOrb`, and `AudioWaveform`.
+- Interactive multiplatform sample with live streaming Workbench, component gallery, workflow graph, and voice session screens.
+- Sample-specific Detekt overrides for declarative Compose UI style.
 
 ### Fixed
 
