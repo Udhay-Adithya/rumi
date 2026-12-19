@@ -559,7 +559,11 @@ internal class WorkbenchController(
         var index = 0
         while (index < tokens.size) {
             val end = minOf(index + tokensPerTick, tokens.size)
-            val piece = tokens.subList(index, end).joinToString(" ")
+            val piece =
+                buildString {
+                    if (index > 0) append(' ')
+                    append(tokens.subList(index, end).joinToString(" "))
+                }
             onAppend(piece)
             index = end
             if (index < tokens.size) delay(delayMillis)
