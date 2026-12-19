@@ -74,7 +74,6 @@ public fun MessageList(
     emptyContent: @Composable () -> Unit = {},
     content: LazyListScope.() -> Unit,
 ) {
-    val versionTracker = remember { VersionTracker(contentVersion) }
     val autoScroll = remember { mutableStateOf(false) }
     val scrollGeneration = remember { mutableIntStateOf(0) }
     val haptics = LocalHapticFeedback.current
@@ -82,30 +81,13 @@ public fun MessageList(
     val animationsEnabled = LocalRumiConfig.current.animationsEnabled
     val scope = rememberCoroutineScope()
     ObserveUserScroll(state = state, autoScroll = autoScroll)
-    LaunchedEffect(state, itemCount, contentVersion) {
-        val generation = scrollGeneration.intValue + 1
-        scrollGeneration.intValue = generation
-        state.onItemCountChanged(itemCount)
-        if (versionTracker.value != contentVersion) {
-            versionTracker.value = contentVersion
-            state.onContentGrew()
-        }
-        if (state.isPinnedToBottom && itemCount > 0) {
-            autoScroll.value = true
-            try {
-                followNewest(state = state, itemCount = itemCount)
-            } finally {
-                releaseAutoScroll(
-                    autoScroll = autoScroll,
-                    scrollGeneration = scrollGeneration,
-                    generation = generation,
-                    listState = state.listState,
-                )
-            }
-        } else {
-            autoScroll.value = false
-        }
-    }
+    MessageListAutoFollow(
+        state = state,
+        itemCount = itemCount,
+        contentVersion = contentVersion,
+        autoScroll = autoScroll,
+        scrollGeneration = scrollGeneration,
+    )
     Box(modifier = modifier) {
         if (itemCount == 0) {
             Box(
@@ -140,6 +122,41 @@ public fun MessageList(
                 },
                 modifier = Modifier.align(Alignment.BottomCenter),
             )
+        }
+    }
+}
+
+@Composable
+private fun MessageListAutoFollow(
+    state: MessageListState,
+    itemCount: Int,
+    contentVersion: Any?,
+    autoScroll: MutableState<Boolean>,
+    scrollGeneration: MutableIntState,
+) {
+    val versionTracker = remember { VersionTracker(contentVersion) }
+    LaunchedEffect(state, itemCount, contentVersion) {
+        val generation = scrollGeneration.intValue + 1
+        scrollGeneration.intValue = generation
+        state.onItemCountChanged(itemCount)
+        if (versionTracker.value != contentVersion) {
+            versionTracker.value = contentVersion
+            state.onContentGrew()
+        }
+        if (state.isPinnedToBottom && itemCount > 0) {
+            autoScroll.value = true
+            try {
+                followNewest(state = state, itemCount = itemCount)
+            } finally {
+                releaseAutoScroll(
+                    autoScroll = autoScroll,
+                    scrollGeneration = scrollGeneration,
+                    generation = generation,
+                    listState = state.listState,
+                )
+            }
+        } else {
+            autoScroll.value = false
         }
     }
 }
