@@ -1,0 +1,9 @@
+config:
+  validation: true
+  warningsAsErrors: false
+  checkExhaustiveness: false
+
+naming:
+  # Ktlint owns function naming and understands @Composable PascalCase names.
+  FunctionNaming:
+    active: false

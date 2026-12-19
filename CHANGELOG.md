@@ -10,3 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Apache License 2.0 and repository hygiene configuration.
+- Multiplatform build targeting Android, iOS, JVM desktop, and WasmJs on Kotlin 2.5 and Compose Multiplatform 1.13.
+- Ktlint, Detekt, ABI validation, and Maven Central publication configuration.
+- `RumiConfig` and `RumiTheme` runtime configuration entry points with unit and Compose UI tests.
+- Multiplatform sample shell for Android, desktop, and web.

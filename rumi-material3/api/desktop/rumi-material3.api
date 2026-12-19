@@ -1,0 +1,4 @@
+public final class io/github/udhayadithya/rumi/material3/RumiThemeKt {
+	public static final fun RumiTheme (Lio/github/udhayadithya/rumi/core/RumiConfig;Landroidx/compose/material3/ColorScheme;Landroidx/compose/material3/Shapes;Landroidx/compose/material3/Typography;Lkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;II)V
+}
+
