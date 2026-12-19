@@ -2,9 +2,11 @@ package io.github.udhayadithya.rumi.material3
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
@@ -16,6 +18,7 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.v2.runComposeUiTest
 import io.github.udhayadithya.rumi.core.LocalRumiConfig
+import io.github.udhayadithya.rumi.core.LocalRumiContentColor
 import io.github.udhayadithya.rumi.core.RumiConfig
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -54,6 +57,23 @@ class RumiThemeTest {
             runOnIdle {
                 assertFalse(observed.animationsEnabled)
                 assertFalse(observed.hapticsEnabled)
+            }
+        }
+
+    @Test
+    fun exposesHostContentColorToCorePrimitives() =
+        runComposeUiTest {
+            var observed = Color.Unspecified
+            setContent {
+                CompositionLocalProvider(LocalContentColor provides Color.Blue) {
+                    RumiTheme {
+                        observed = LocalRumiContentColor.current
+                    }
+                }
+            }
+
+            runOnIdle {
+                assertEquals(Color.Blue, observed)
             }
         }
 

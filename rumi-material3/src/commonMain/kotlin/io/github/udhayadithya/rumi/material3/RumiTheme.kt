@@ -1,12 +1,14 @@
 package io.github.udhayadithya.rumi.material3
 
 import androidx.compose.material3.ColorScheme
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.Typography
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import io.github.udhayadithya.rumi.core.LocalRumiConfig
+import io.github.udhayadithya.rumi.core.LocalRumiContentColor
 import io.github.udhayadithya.rumi.core.RumiConfig
 
 /**
@@ -23,7 +25,10 @@ public fun RumiTheme(
     typography: Typography = MaterialTheme.typography,
     content: @Composable () -> Unit,
 ) {
-    CompositionLocalProvider(LocalRumiConfig provides config) {
+    CompositionLocalProvider(
+        LocalRumiConfig provides config,
+        LocalRumiContentColor provides LocalContentColor.current,
+    ) {
         MaterialTheme(
             colorScheme = colorScheme,
             shapes = shapes,

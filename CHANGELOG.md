@@ -18,3 +18,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Think-tag stream parser and accumulator with chunk-boundary-safe reasoning extraction.
 - Typewriter, message-list follow, and graph layout utilities with deterministic tests.
 - Unstyled shimmer, pulse, and streaming cursor primitives that respect `RumiConfig` motion settings.
+- `RumiTheme` seeds core content color from the host Material 3 `LocalContentColor`.
