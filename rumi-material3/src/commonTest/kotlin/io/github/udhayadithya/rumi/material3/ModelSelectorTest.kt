@@ -22,7 +22,7 @@ class ModelSelectorTest {
     @Test
     fun triggerShowsSelectedModelOrFallbackWhenSelectionIsMissing() =
         runComposeUiTest {
-            val models = listOf(gptModel, claudeModel)
+            val models = listOf(atlasModel, novaModel)
             var selectedId by mutableStateOf<String?>("missing-id")
             setContent {
                 RumiTheme {
@@ -36,19 +36,19 @@ class ModelSelectorTest {
             onNodeWithContentDescription("Select model").assertIsDisplayed()
             onNodeWithText("Select model").assertIsDisplayed()
 
-            runOnIdle { selectedId = gptModel.id }
+            runOnIdle { selectedId = atlasModel.id }
             waitForIdle()
 
-            onNodeWithContentDescription("Model: GPT-4o").assertIsDisplayed()
-            onNodeWithText("GPT-4o").assertIsDisplayed()
-            onNodeWithText("OpenAI").assertIsDisplayed()
+            onNodeWithContentDescription("Model: Atlas Pro").assertIsDisplayed()
+            onNodeWithText("Atlas Pro").assertIsDisplayed()
+            onNodeWithText("Rumi Labs").assertIsDisplayed()
         }
 
     @Test
     fun openingSheetSelectsModelInvokesCallbackAndCloses() =
         runComposeUiTest {
-            val models = listOf(gptModel, claudeModel)
-            var selectedId by mutableStateOf(gptModel.id)
+            val models = listOf(atlasModel, novaModel)
+            var selectedId by mutableStateOf(atlasModel.id)
             var selectedModel: ModelOption? = null
             setContent {
                 RumiTheme {
@@ -63,26 +63,26 @@ class ModelSelectorTest {
                 }
             }
 
-            onNodeWithContentDescription("Model: GPT-4o").performClick()
+            onNodeWithContentDescription("Model: Atlas Pro").performClick()
             waitForIdle()
 
             onNodeWithText("Choose a model").assertIsDisplayed()
-            onNode(isSelected().and(hasText("GPT-4o"))).assertIsDisplayed()
+            onNode(isSelected().and(hasText("Atlas Pro"))).assertIsDisplayed()
             onNodeWithText("Fast general model").assertIsDisplayed()
             onNodeWithText("Tools").assertIsDisplayed()
             onNodeWithText("128k context").assertIsDisplayed()
             onNodeWithText("Default").assertIsDisplayed()
-            onNodeWithText("Claude Sonnet").assertIsDisplayed()
-            onNodeWithText("Anthropic").assertIsDisplayed()
+            onNodeWithText("Nova Mini").assertIsDisplayed()
+            onNodeWithText("Northstar").assertIsDisplayed()
             onNodeWithText("200k context").assertIsDisplayed()
 
-            onNodeWithText("Claude Sonnet").performClick()
+            onNodeWithText("Nova Mini").performClick()
             waitForIdle()
 
-            assertEquals(claudeModel, selectedModel)
-            assertEquals(claudeModel.id, selectedId)
+            assertEquals(novaModel, selectedModel)
+            assertEquals(novaModel.id, selectedId)
             onNodeWithText("Choose a model").assertDoesNotExist()
-            onNodeWithContentDescription("Model: Claude Sonnet").assertIsDisplayed()
+            onNodeWithContentDescription("Model: Nova Mini").assertIsDisplayed()
         }
 
     @Test
@@ -107,7 +107,7 @@ class ModelSelectorTest {
             setContent {
                 RumiTheme {
                     ModelSelector(
-                        models = listOf(gptModel),
+                        models = listOf(atlasModel),
                         enabled = false,
                     )
                 }
@@ -118,22 +118,22 @@ class ModelSelectorTest {
         }
 }
 
-private val gptModel =
+private val atlasModel =
     ModelOption(
-        id = "gpt-4o",
-        name = "GPT-4o",
-        provider = "OpenAI",
+        id = "atlas-pro",
+        name = "Atlas Pro",
+        provider = "Rumi Labs",
         description = "Fast general model",
         contextWindowTokens = 128000,
         capabilities = setOf(ModelCapability.Reasoning, ModelCapability.Tools, ModelCapability.Vision),
         badge = "Default",
     )
 
-private val claudeModel =
+private val novaModel =
     ModelOption(
-        id = "claude-sonnet",
-        name = "Claude Sonnet",
-        provider = "Anthropic",
+        id = "nova-mini",
+        name = "Nova Mini",
+        provider = "Northstar",
         description = "Long context writing model",
         contextWindowTokens = 200000,
         capabilities = setOf(ModelCapability.Reasoning, ModelCapability.Streaming),
