@@ -1,0 +1,43 @@
+# Gradle
+
+.gradle/
+build/
+**/build/
+.kotlin/
+local.properties
+captures/
+
+# IDEs and editors
+
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.swp
+
+# macOS
+
+.DS_Store
+
+# Local notes
+
+NOTES.local.md
+
+# Secrets and signing material
+
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+private.properties
+
+# Web tooling and test output
+
+node_modules/
+playwright-report/
+test-results/
+*.log
