@@ -37,6 +37,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Tag-driven release workflow for signed Maven Central publishing and GitHub releases.
 - README, getting started, architecture, component, theming and accessibility, sample, release, and contributing documentation.
 
+### Changed
+
+- Fill in the Apache 2.0 copyright notice for 2026 Udhay Adithya J.
+
 ### Fixed
 
 - Type `MessagePart.Source.source` and `MessagePart.Artifact.artifact` as the normalized core models instead of the part classes.

@@ -347,3 +347,5 @@ Maintainer setup and secret names are documented in [docs/releasing.md](docs/rel
 ## License
 
 Rumi is licensed under the [Apache License, Version 2.0](LICENSE).
+
+Copyright 2026 Udhay Adithya J.
