@@ -30,3 +30,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Branching components: `CheckpointDivider` and `BranchSwitcher`.
 - Workflow graph component: `AgentGraph` with layered layout, zoom controls, and accessible node actions.
 - Voice components: `VoiceSessionBar`, `VoiceOrb`, and `AudioWaveform`.
+
+### Fixed
+
+- Type `MessagePart.Source.source` and `MessagePart.Artifact.artifact` as the normalized core models instead of the part classes.
+- Return an immutable attachment snapshot from `PromptComposerState` so equality behaves consistently on every platform.

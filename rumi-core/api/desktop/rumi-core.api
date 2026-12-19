@@ -421,12 +421,12 @@ public final class io/github/udhayadithya/rumi/core/MessagePart$Approval : io/gi
 
 public final class io/github/udhayadithya/rumi/core/MessagePart$Artifact : io/github/udhayadithya/rumi/core/MessagePart {
 	public static final field $stable I
-	public fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;)V
-	public final fun component1 ()Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
-	public final fun copy (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
-	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public fun <init> (Lio/github/udhayadithya/rumi/core/Artifact;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/Artifact;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/Artifact;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;Lio/github/udhayadithya/rumi/core/Artifact;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getArtifact ()Lio/github/udhayadithya/rumi/core/MessagePart$Artifact;
+	public final fun getArtifact ()Lio/github/udhayadithya/rumi/core/Artifact;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -481,15 +481,15 @@ public final class io/github/udhayadithya/rumi/core/MessagePart$Reasoning : io/g
 
 public final class io/github/udhayadithya/rumi/core/MessagePart$Source : io/github/udhayadithya/rumi/core/MessagePart {
 	public static final field $stable I
-	public fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;)V
-	public synthetic fun <init> (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public fun <init> (Lio/github/udhayadithya/rumi/core/Source;Ljava/lang/Integer;)V
+	public synthetic fun <init> (Lio/github/udhayadithya/rumi/core/Source;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lio/github/udhayadithya/rumi/core/Source;
 	public final fun component2 ()Ljava/lang/Integer;
-	public final fun copy (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
-	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Lio/github/udhayadithya/rumi/core/MessagePart$Source;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public final fun copy (Lio/github/udhayadithya/rumi/core/Source;Ljava/lang/Integer;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public static synthetic fun copy$default (Lio/github/udhayadithya/rumi/core/MessagePart$Source;Lio/github/udhayadithya/rumi/core/Source;Ljava/lang/Integer;ILjava/lang/Object;)Lio/github/udhayadithya/rumi/core/MessagePart$Source;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCitationIndex ()Ljava/lang/Integer;
-	public final fun getSource ()Lio/github/udhayadithya/rumi/core/MessagePart$Source;
+	public final fun getSource ()Lio/github/udhayadithya/rumi/core/Source;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }

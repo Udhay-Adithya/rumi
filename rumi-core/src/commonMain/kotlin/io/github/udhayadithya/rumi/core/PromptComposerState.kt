@@ -23,9 +23,9 @@ public class PromptComposerState(
 
     private val attachmentItems = mutableStateListOf<PromptAttachment>()
 
-    /** Attachments currently staged for the next prompt. */
+    /** Immutable snapshot of attachments currently staged for the next prompt. */
     public val attachments: List<PromptAttachment>
-        get() = attachmentItems
+        get() = attachmentItems.toList()
 
     /** True when the draft has non-whitespace text. */
     public val canSend: Boolean

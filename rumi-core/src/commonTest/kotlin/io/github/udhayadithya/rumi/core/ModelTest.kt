@@ -45,6 +45,17 @@ class ModelTest {
     }
 
     @Test
+    fun messagePartsWrapNormalizedSourcesAndArtifacts() {
+        val source = Source(id = "s1", title = "Docs", url = "https://example.com")
+        val artifact = Artifact(id = "a1", title = "Brief")
+        val sourcePart: MessagePart = MessagePart.Source(source, citationIndex = 1)
+        val artifactPart: MessagePart = MessagePart.Artifact(artifact)
+
+        assertEquals(source, (sourcePart as MessagePart.Source).source)
+        assertEquals(artifact, (artifactPart as MessagePart.Artifact).artifact)
+    }
+
+    @Test
     fun modelsStoreCapabilitiesAndAttachments() {
         val model =
             ModelOption(

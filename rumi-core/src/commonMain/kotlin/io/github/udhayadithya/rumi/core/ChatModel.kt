@@ -74,7 +74,7 @@ public sealed interface MessagePart {
     /** A cited source attached to a message. */
     @Immutable
     public data class Source(
-        val source: Source,
+        val source: io.github.udhayadithya.rumi.core.Source,
         val citationIndex: Int? = null,
     ) : MessagePart
 
@@ -101,7 +101,7 @@ public sealed interface MessagePart {
     /** A generated file, snippet, or other deliverable. */
     @Immutable
     public data class Artifact(
-        val artifact: Artifact,
+        val artifact: io.github.udhayadithya.rumi.core.Artifact,
     ) : MessagePart
 }
 
